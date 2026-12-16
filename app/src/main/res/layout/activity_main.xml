@@ -294,8 +294,9 @@
                             android:textStyle="bold" />
                     </LinearLayout>
 
-                    <com.google.android.material.button.OutlinedButton
+                    <com.google.android.material.button.MaterialButton
                         android:id="@+id/btnChangeTime"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/change_time"
