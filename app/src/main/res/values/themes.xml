@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.YasinDailyReminder" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/sy_green_700</item>
+        <item name="colorOnPrimary">@color/sy_white</item>
+        <item name="colorPrimaryContainer">@color/sy_mint</item>
+        <item name="colorOnPrimaryContainer">@color/sy_green_900</item>
+        <item name="colorSecondary">@color/sy_gold_accent</item>
+        <item name="colorOnSecondary">@color/sy_hero_green</item>
+        <item name="android:colorBackground">@color/sy_bg</item>
+        <item name="colorSurface">@color/sy_surface</item>
+        <item name="colorOnSurface">@color/sy_ink</item>
+        <item name="android:statusBarColor">@color/sy_hero_green</item>
+        <item name="android:navigationBarColor">@color/sy_bg</item>
+    </style>
+</resources>

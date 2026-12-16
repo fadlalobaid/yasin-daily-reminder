@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تذكير سورة يس</string>
+    <string name="surah_title">سورة يس</string>
+    <string name="surah_subtitle">الورد اليومي المبارك</string>
+    <string name="surah_bismillah">﴿ يس ۝ وَالْقُرْآنِ الْحَكِيمِ ﴾</string>
+
+    <string name="streak_title">سلسلة القراءة المتتالية</string>
+    <string name="mark_read_today">تمت القراءة اليوم</string>
+    <string name="already_read_today">تمت القراءة اليوم ✓</string>
+    <string name="status_pending_today">لم تُسجّل قراءة اليوم بعد</string>
+    <string name="status_done_today">أحسنت! تم تسجيل وردك اليوم</string>
+    <string name="best_streak_label">أطول سلسلة</string>
+    <string name="total_reads_label">إجمالي الأيام</string>
+
+    <string name="reminder_title">التذكير اليومي</string>
+    <string name="reminder_enable">تفعيل التذكير اليومي</string>
+    <string name="reminder_time_label">وقت التذكير</string>
+    <string name="change_time">تغيير الوقت</string>
+    <string name="test_notification">تجربة الإشعار</string>
+
+    <string name="notification_channel_name">تذكير سورة يس اليومي</string>
+    <string name="notification_channel_desc">تنبيه يومي لتذكيرك بقراءة سورة يس</string>
+    <string name="notification_title">موعد وردك اليومي: سورة يس</string>
+    <string name="notification_body">لا تنسَ قراءة سورة يس اليوم للحفاظ على سلسلتك المتتالية.</string>
+
+    <string name="permission_needed">يرجى السماح بالإشعارات لتفعيل التذكير اليومي</string>
+    <string name="reminder_scheduled">تم ضبط التذكير اليومي على الساعة %1$s</string>
+    <string name="reminder_disabled">تم إيقاف التذكير اليومي</string>
+</resources>

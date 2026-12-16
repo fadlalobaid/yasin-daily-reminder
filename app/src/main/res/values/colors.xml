@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Syrian Visual Identity (jihat.org/visual-identity) -->
+    <color name="sy_hero_green">#002623</color>
+    <color name="sy_green_900">#04332B</color>
+    <color name="sy_green_800">#054239</color>
+    <color name="sy_green_700">#0B6456</color>
+    <color name="sy_green_600">#12836F</color>
+
+    <color name="sy_gold">#B9A779</color>
+    <color name="sy_gold_accent">#C5A059</color>
+    <color name="sy_gold_soft">#E7D3A1</color>
+    <color name="sy_bronze">#988561</color>
+
+    <color name="sy_mint">#CFE3D9</color>
+    <color name="sy_mint_soft">#EDF4F0</color>
+    <color name="sy_wheat">#EDEBE0</color>
+
+    <!-- Surfaces & Text (Light) -->
+    <color name="sy_bg">#F7F8F6</color>
+    <color name="sy_surface">#FFFFFF</color>
+    <color name="sy_ink">#14201B</color>
+    <color name="sy_muted">#5B6B63</color>
+    <color name="sy_line">#DFE7E1</color>
+    <color name="sy_white">#FFFFFF</color>
+</resources>
